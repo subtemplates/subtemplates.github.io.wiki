@@ -8,7 +8,7 @@ The purpose of this repo is to house all of the subtemplates we use for a centra
 * ui_details
 * [ui_email](https://github.com/subtemplates/subtemplates.github.io/wiki/ui_email)
 * [ui_email_placeholder](https://github.com/subtemplates/subtemplates.github.io/wiki/ui_email_placeholder)
-* ui_gift_hidden
+* [ui_gift_hidden](https://github.com/subtemplates/subtemplates.github.io/wiki/ui_gift_hidden)
 * ui_gift_select
 * ui_gift_select_color
 * ui_submit
