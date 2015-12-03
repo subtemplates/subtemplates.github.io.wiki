@@ -1,4 +1,4 @@
-The purpose of this repo is to house all of the subtemplates we use for a centralized place for employees and contract workers. This enables us to have a semblance of history for any changes made now, where we can easily roll back or make adjustments across the board.
+The purpose of this repo is to house all of the subtemplates in a centralized place for employees and contract workers. This enables us to have a semblance of history for any changes made now, where we can easily roll back or make adjustments across the board.
 
 #Subtemplates
 * htmlshiv
