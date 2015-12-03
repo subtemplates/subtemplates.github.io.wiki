@@ -15,11 +15,11 @@ The purpose of this repo is to house all of the subtemplates we use for a centra
 
 #How To Use
 In order to use these subtemplates, you need to reference the following JavaScript file near the bottom of your page:
-
-    <script src="http://subtemplates.github.io/subtemplates.js"></script>
-
+```html
+<script src="http://subtemplates.github.io/subtemplates.js"></script>
+```
 Then use the following html syntax for the template tags:
-
-    <template class="g2-template">ui_email</template>
-
+```html
+<template class="g2-template">ui_email</template>
+```
 This will take the contents of the ui_email/index.html file, and replace the template tag with it.
