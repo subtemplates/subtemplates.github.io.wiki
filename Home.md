@@ -1,23 +1,25 @@
 The purpose of this repo is to house all of the subtemplates we use for a centralized place for employees and contract workers. This enables us to have a semblance of history for any changes made now, where we can easily roll back or make adjustments across the board.
 
 #Subtemplates
-*htmlshiv
-*ui_cg_footer
-*ui_cg_fulfillment
-*ui_cg_service
-*ui_details
-*ui_email
-*ui_email_placeholder
-*ui_gift_hidden
-*ui_gift_select
-*ui_gift_select_color
-*ui_submit
+* htmlshiv
+* ui_cg_footer
+* ui_cg_fulfillment
+* ui_cg_service
+* ui_details
+* ui_email
+* ui_email_placeholder
+* ui_gift_hidden
+* ui_gift_select
+* ui_gift_select_color
+* ui_submit
 
 #How To Use
 In order to use these subtemplates, you need to reference the following JavaScript file near the bottom of your page:
-`<script src="http://subtemplates.github.io/subtemplates.js"></script>`
+
+    <script src="http://subtemplates.github.io/subtemplates.js"></script>
 
 Then use the following html syntax for the template tags:
-`<template class="g2-template">ui_email</template>`
+
+    <template class="g2-template">ui_email</template>
 
 This will take the contents of the ui_email/index.html file, and replace the template tag with it.
