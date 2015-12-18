@@ -9,9 +9,7 @@ Place the following where you want the code to be placed:
 
 This is what will show up in its place:
 ```html
-<div class="email-wrapper">
-  <input type="email" name="email" id="email" placeholder="Enter Your Email" value="{email}">
-</div>
+<input type="email" name="email" id="email" placeholder="Enter Your Email" value="{email}">
 ```
 
 Make sure you have the [subtemplates.js](http://subtemplates.github.io/subtemplates.js) file included in the page.
